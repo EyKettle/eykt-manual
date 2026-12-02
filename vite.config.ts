@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import solid from "@solidjs/vite-plugin";
 import fontExtractor from "vite-font-extractor-plugin";
 import { fileRoutes } from "filesystem-routing/vite";
-import checkDictionaries from "./plugins/check-dictionaries.ts";
+import checkDictionaries from "./vite/check-dictionaries.ts";
 
 export default defineConfig({
 	// Turnkey client mode: no index.html and no mount file — the plugin
