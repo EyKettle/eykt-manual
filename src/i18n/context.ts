@@ -1,8 +1,13 @@
 // oxlint-disable solid/reactivity
 import { Accessor, createEffect, createMemo, createSignal } from "solid-js";
 import { DictCache, Dictionary, Locale, Namespace } from "./types";
-import { resolveTemplate, Translator, translator } from "@solid-primitives/i18n";
-import { getRequestEvent, isServer, serializeCookie } from "@solidjs/web";
+import {
+	resolveRichTemplate,
+	resolveTemplate,
+	Translator,
+	translator,
+} from "@solid-primitives/i18n";
+import { getRequestEvent, isServer, serializeCookie, type JSX } from "@solidjs/web";
 import { cacheDictPages, dictForLocale, dictPageForPath } from "./dict";
 import { matchLocale } from "./locale";
 import { defaultLocale } from "./config";
@@ -36,7 +41,7 @@ const dict = isServer
 			return cacheDictPages(l, missing, dictCache);
 		});
 
-export const { t } = createTranslator(locale, dict);
+export const { t, rt } = createTranslator(locale, dict);
 
 function pathname(): string {
 	if (isServer) return new URL(getRequestEvent()!.request.url).pathname;
@@ -48,6 +53,7 @@ function createTranslator<D extends Record<string, unknown>>(
 	dict: Accessor<D>,
 ): {
 	t: Translator<D, string>;
+	rt: Translator<D, string | JSX.Element>;
 } {
 	if (!isServer)
 		createEffect(
@@ -61,6 +67,7 @@ function createTranslator<D extends Record<string, unknown>>(
 		);
 
 	const t = translator(dict, resolveTemplate);
+	const rt = translator(dict, resolveRichTemplate);
 
-	return { t };
+	return { t, rt };
 }
