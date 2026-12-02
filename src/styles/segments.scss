@@ -5,3 +5,14 @@ code.at.id {
   color: var(--eykt-color-on-secondary-container);
   background-color: var(--eykt-color-secondary-container);
 }
+
+.icon-before.github::before {
+  content: '';
+  background-color: var(--eykt-color-on-surface);
+  mask: url("logo/github.svg") center / contain no-repeat;
+  display: inline-block;
+  margin-right: var(--eykt-space-2);
+  width: 0.875em;
+  aspect-ratio: 1;
+  vertical-align: middle;
+}
