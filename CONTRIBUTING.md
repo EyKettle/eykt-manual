@@ -1,5 +1,7 @@
 # Contribution Guidebook
 
+English | [中文](CONTRIBUTING.zh-Hans.md)
+
 Emmm, weird, why would somebody want to contribute to this project?
 Well, perhaps that's what piqued your curiosity, leading you to open this contribution guide?
 
