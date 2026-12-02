@@ -12,4 +12,7 @@ export default {
 	moments: "Moments",
 	"moments.desc": "See what I'm thinking",
 	"name.mine": "EyKettle",
+	"project.self": "The source code of this site",
+	"project.ui": "The UI library for EyKettle's sites",
+	"tech.solid": "The web framework of this site",
 } as const;

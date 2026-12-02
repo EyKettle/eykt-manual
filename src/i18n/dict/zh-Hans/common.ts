@@ -14,4 +14,7 @@ export default {
 	moments: "动态",
 	"moments.desc": "了解我在想什么",
 	"name.mine": "电水壶",
+	"project.self": "这个站点的源码",
+	"project.ui": "电水壶为站点创建的 UI 库",
+	"tech.solid": "站点的 Web 框架",
 } as const satisfies DictionaryOf<"common">;
