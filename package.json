@@ -8,7 +8,7 @@
     "build": "vite build",
     "serve": "vite preview",
     "lint": "tsc --noEmit & oxlint src",
-    "icon:shake": "tsx scripts/icon-tree-shaking/cli.ts",
+    "icon:shake": "tsx scripts/icon-tree-shaking.ts",
     "prebuild": "pnpm icon:shake"
   },
   "imports": {
