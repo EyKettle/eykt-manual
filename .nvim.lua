@@ -56,7 +56,7 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 local eykt_ui_root = vim.uv.fs_realpath(root .. "/node_modules/eykt-ui")
 local css_config = {
 	cmd = { "css-variable-lsp" },
-	filetypes = { "css", "scss", "html" },
+	filetypes = { "css", "scss", "html", "typescriptreact" },
 	root_dir = root_dir,
 }
 if eykt_ui_root then
