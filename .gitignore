@@ -3,3 +3,7 @@ dist/
 
 # Auto-generated Type files
 **/*.d.ts
+
+# Auto-generated Configurations
+vite/font-config.ts
+src/styles/icon-font.css
