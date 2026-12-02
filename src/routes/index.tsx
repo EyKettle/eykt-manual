@@ -11,21 +11,21 @@ export default function () {
 			<Title>{t("home.title", { at: t("name.mine") })}</Title>
 			<div class="page wide container focus">
 				<h1>{rt("home.title", { at: <code class="at id">@{t("name.mine")}</code> })}</h1>
-				<label>{t("about.self")}</label>
+				<div>{t("about.self")}</div>
 				<div class="container column merge-card">
 					<Card class="entrance articles" onCall={() => navigate(paths.articles)}>
 						<h3>
 							<Icon id="article" class="gap after" />
 							{t("articles")}
 						</h3>
-						<label>{t("articles.desc")}</label>
+						<div>{t("articles.desc")}</div>
 					</Card>
 					<Card class="entrance moments">
 						<h3>
 							<Icon id="cognition" class="gap after" />
 							{t("moments")}
 						</h3>
-						<label>{t("moments.desc")}</label>
+						<div>{t("moments.desc")}</div>
 					</Card>
 				</div>
 				<Button
