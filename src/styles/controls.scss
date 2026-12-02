@@ -1,3 +1,13 @@
+button {
+  &.icon-left {
+    padding-left: 0.75em;
+  }
+
+  &.icon-right {
+    padding-right: 0.75em;
+  }
+}
+
 .page.focus {
   padding-top: 6rem;
   padding-bottom: 8rem;
