@@ -1,6 +1,6 @@
 import { Title } from "@solidjs/meta";
 import { t, rt } from "#i18n";
-import { Card, Icon } from "eykt-ui";
+import { Button, Card, Icon } from "eykt-ui";
 import { useNavigate } from "@solidjs/router";
 import { paths } from "../router";
 
@@ -28,6 +28,16 @@ export default function () {
 						<label>{t("moments.desc")}</label>
 					</Card>
 				</div>
+				<Button
+					class="secondary pill icon-left"
+					style={{
+						"align-self": "center",
+					}}
+					onCall={() => navigate(paths.about)}
+				>
+					<Icon id="info" />
+					{t("about")}
+				</Button>
 			</div>
 		</>
 	);
