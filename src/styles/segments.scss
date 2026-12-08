@@ -14,5 +14,6 @@ code.at.id {
   margin-right: var(--eykt-space-2);
   width: 0.875em;
   aspect-ratio: 1;
-  vertical-align: middle;
+  vertical-align: baseline;
+  translate: 0 0.075em;
 }
