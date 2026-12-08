@@ -6,8 +6,10 @@ export default function () {
 	return (
 		<>
 			<Title>{"Eykt - " + t("articles.title")}</Title>
-			<h1>{t("articles.title")}</h1>
-			<ArticleList />
+			<div class="page wide container focus">
+				<h1>{t("articles.title")}</h1>
+				<ArticleList />
+			</div>
 		</>
 	);
 }
