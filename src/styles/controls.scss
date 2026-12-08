@@ -92,11 +92,10 @@ button {
 }
 
 .tag {
+  font-size: 0.875em;
   padding: var(--eykt-padding-small);
-
-  border-radius: var(--eykt-radius-large);
-  color: var(--eykt-color-on-secondary);
-  background-color: var(--eykt-color-secondary);
+  color: var(--eykt-color-primary);
+  background-color: var(--eykt-color-surface-bright);
 }
 
 .card.article {

@@ -6,6 +6,6 @@ interface Props {
 	id: number;
 }
 const Tag: Component<Props> = (props) => {
-	return <Box class="tag">{tagFromId(props.id)}</Box>;
+	return <Box class="pill tag">{tagFromId(props.id)}</Box>;
 };
 export default Tag;
