@@ -1,5 +1,5 @@
 // oxlint-disable solid/reactivity
-import { Accessor, createEffect, createMemo, createSignal } from "solid-js";
+import { Accessor, createEffect, createMemo, createRoot, createSignal } from "solid-js";
 import { DictCache, Dictionary, Locale, Namespace } from "./types";
 import {
 	resolveRichTemplate,
@@ -55,16 +55,25 @@ function createTranslator<D extends Record<string, unknown>>(
 	t: Translator<D, string>;
 	rt: Translator<D, string | JSX.Element>;
 } {
-	if (!isServer)
-		createEffect(
-			() => locale(),
-			(l) => {
-				document.cookie = serializeCookie("language", l, {
-					maxAge: 31536000,
-					sameSite: "Lax",
-				});
-			},
-		);
+	const disposeLocaleEffect = !isServer
+		? createRoot((dispose) => {
+				createEffect(
+					() => locale(),
+					(l) => {
+						document.cookie = serializeCookie("language", l, {
+							maxAge: 31536000,
+							sameSite: "Lax",
+						});
+					},
+				);
+
+				return dispose;
+			})
+		: undefined;
+
+	if (import.meta.hot) {
+		import.meta.hot.dispose(() => disposeLocaleEffect?.());
+	}
 
 	const t = translator(dict, resolveTemplate);
 	const rt = translator(dict, resolveRichTemplate);
