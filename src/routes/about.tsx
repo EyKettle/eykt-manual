@@ -1,35 +1,14 @@
-import { Button, Card, Icon } from "eykt-ui";
+import { Card } from "eykt-ui";
 import { t } from "#i18n";
 import { Title } from "@solidjs/meta";
-import { useNavigate } from "@solidjs/router";
+import TitleBar from "../controls/title-bar";
 
 export default function () {
-	const navigate = useNavigate();
-
 	return (
 		<>
 			<Title>EyKt - {t("about.title")}</Title>
 			<div class="page wide container focus">
-				<div
-					class="container column"
-					style={{
-						"margin-bottom": "var(--eykt-space-4)",
-					}}
-				>
-					<Button
-						onCall={() => navigate(-1)}
-						class="secondary circle"
-						style={{
-							"font-size": "1.25rem",
-							width: "3rem",
-							padding: "unset",
-							"margin-right": "var(--eykt-space-3)",
-						}}
-					>
-						<Icon id="arrow_back" />
-					</Button>
-					<h1>{t("about.title")}</h1>
-				</div>
+				<TitleBar title={t("about.title")} />
 				<div
 					style={{
 						display: "grid",
