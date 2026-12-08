@@ -2,6 +2,7 @@ import type { DictionaryOf } from "../../types";
 
 export default {
 	"empty.here": "这里没什么东西",
+	notFound: "未找到",
 	back: "返回",
 	home: "主页",
 	"home.title": "{{at}} 的说明书",

@@ -1,7 +1,7 @@
 import { Title } from "@solidjs/meta";
 import { t } from "#i18n";
-import ArticleList from "../controls/article/list";
-import TitleBar from "../controls/title-bar";
+import ArticleList from "../../controls/article/list";
+import TitleBar from "../../controls/title-bar";
 
 export default function () {
 	return (
