@@ -1,4 +1,4 @@
-const tags = ["demo", "system"] as const;
+const tags = ["demo", "system", "test"] as const;
 
 export function tagFromId(id: number) {
 	return tags[id];
