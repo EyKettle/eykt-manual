@@ -6,7 +6,7 @@ export default function App() {
 	return (
 		<Router>
 			{(props) => (
-				<main class="preview page content">
+				<main class="page content">
 					{props.children}
 					<FloatBar />
 				</main>
