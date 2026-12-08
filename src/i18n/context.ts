@@ -30,16 +30,19 @@ const dictPage = isServer
 	: createMemo<Namespace>(() => dictPageForPath(pathname()));
 const dict = isServer
 	? () => dictForLocale(locale(), dictCache)
-	: createMemo<Dictionary>(() => {
-			const l = locale();
-			const page = dictPage();
+	: createMemo<Dictionary>(
+			() => {
+				const l = locale();
+				const page = dictPage();
 
-			const needed = page == "common" ? [page] : (["common", page] as const);
-			const missing = needed.filter((ns) => !dictCache.has(`${l}:${ns}`));
+				const needed = page == "common" ? [page] : (["common", page] as const);
+				const missing = needed.filter((ns) => !dictCache.has(`${l}:${ns}`));
 
-			if (missing.length === 0) return dictForLocale(l, dictCache);
-			return cacheDictPages(l, missing, dictCache);
-		});
+				if (missing.length === 0) return dictForLocale(l, dictCache);
+				return cacheDictPages(l, missing, dictCache);
+			},
+			{ lazy: true },
+		);
 
 export const { t, rt } = createTranslator(locale, dict);
 

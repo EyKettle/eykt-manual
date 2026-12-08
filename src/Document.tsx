@@ -1,6 +1,6 @@
 import type { ParentProps } from "solid-js";
 import { HydrationScript } from "@solidjs/web";
-import { locale } from "#i18n";
+import { locale, I18nProvider } from "#i18n";
 
 // The document shell picked up by the src/Document.* convention: it renders the
 // full <html> and is where head tags go. Compiled only into the prerendered
@@ -20,7 +20,9 @@ export default function Document(props: ParentProps) {
 				<title>eykt-ui preview</title>
 				<HydrationScript />
 			</head>
-			<body>{props.children}</body>
+			<body>
+				<I18nProvider>{props.children}</I18nProvider>
+			</body>
 		</html>
 	);
 }

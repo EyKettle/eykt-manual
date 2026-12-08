@@ -2,19 +2,29 @@ import { parseCookieHeader, RequestEvent } from "@solidjs/web";
 import { pickLocale } from "./locale";
 import { cacheDictPages, dictPageForPath } from "./dict";
 import { dictCache } from "./context";
-import { Locale } from "./types";
+import { Locale, Namespace, Dictionary } from "./types";
 
 export async function handleI18nRequest(event: RequestEvent) {
-	event.locals.locale = pickLocale({
+	const locale = pickLocale({
 		cookie: parseCookieHeader(event.request.headers.get("cookie"))["language"],
 	});
-	await cacheDictPages(
-		event.locals.locale,
-		[dictPageForPath(new URL(event.request.url).pathname)],
-		dictCache,
-	);
+
+	const page = dictPageForPath(new URL(event.request.url).pathname);
+	const needed = page === "common" ? (["common"] as const) : (["common", page] as const);
+
+	await cacheDictPages(locale, needed, dictCache);
+
+	event.locals.i18n = {
+		locale,
+		pages: Object.fromEntries(needed.map((ns) => [ns, dictCache.get(`${locale}:${ns}`)!])),
+	};
+}
+
+export interface I18nBootstrap {
+	locale: Locale;
+	pages: Partial<Record<Namespace, Dictionary>>;
 }
 
 export interface I18nLocals {
-	locale?: Locale;
+	i18n: I18nBootstrap;
 }
