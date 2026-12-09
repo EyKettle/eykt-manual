@@ -6,6 +6,7 @@ import { createMemo, Show } from "solid-js";
 import { fakeArticleMetadatas } from "../../article/metadata";
 import { t } from "#i18n";
 import TitleBar from "../../controls/title-bar";
+import { paths } from "../../router";
 
 export const route = defineFileRoute("/articles/:id", {
 	preload: ({ params }) => void getArticle(params.id),
@@ -17,7 +18,7 @@ export default function Article(props: RouteProps<typeof route>) {
 		<>
 			<Title>Eykt - {article() ? article()!.metadata.title : t("notFound")}</Title>
 			<div class="page wide focus">
-				<TitleBar title={article()!.metadata.title} />
+				<TitleBar title={article()!.metadata.title} backPath={paths.articles} />
 				<Show when={article()} fallback={<div>{t("empty.here")}</div>}>
 					<div>{article()!.content}</div>
 				</Show>
