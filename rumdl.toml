@@ -1,0 +1,15 @@
+[global]
+flavor = "gfm"
+
+[per-file-ignores]
+"public/articles/*.md" = ["MD041"]
+
+[MD013]
+line-length = 0
+reflow = true
+reflow-mode = "sentence-per-line"
+cjk-soft-break = "join"
+
+[MD060]
+enabled = true
+style = "compact"
