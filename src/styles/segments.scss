@@ -17,3 +17,14 @@ code.at.id {
   vertical-align: baseline;
   translate: 0 0.075em;
 }
+
+.icon-shift {
+  &::before {
+    translate: 0 -0.075em;
+  }
+}
+
+.text-center {
+  text-align: center;
+  white-space: pre-wrap;
+}
