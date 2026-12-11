@@ -1,6 +1,7 @@
 export default {
 	"empty.here": "There's nothing here",
 	notFound: "Not Found",
+	"notFound.page": "Did not find this page.\nYou might go to the wrong address.",
 	back: "Back",
 	home: "Home",
 	"home.title": "The Manual of {{at}}",
