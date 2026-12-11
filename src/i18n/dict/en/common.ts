@@ -17,4 +17,7 @@ export default {
 	"project.self": "The source code of this site",
 	"project.ui": "The UI library for EyKettle's sites",
 	"tech.solid": "The web framework of this site",
+	works: "Works",
+	"works.title": "Portfolio",
+	"works.desc": "Try my ideas",
 } as const;

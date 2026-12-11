@@ -19,4 +19,7 @@ export default {
 	"project.self": "这个站点的源码",
 	"project.ui": "电水壶为站点创建的 UI 库",
 	"tech.solid": "站点的 Web 框架",
+	works: "作品",
+	"works.title": "作品集",
+	"works.desc": "试试我的想法",
 } as const satisfies DictionaryOf<"common">;
