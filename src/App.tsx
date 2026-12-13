@@ -1,6 +1,6 @@
-import "./App.css";
 import { Router } from "./router";
 import FloatBar from "./controls/float-bar";
+import "./App.css";
 
 export default function App() {
 	return (
