@@ -21,6 +21,16 @@ code.at.id {
     background-color: var(--eykt-color-on-surface);
     mask: url("logo/github.svg") center / contain no-repeat;
   }
+
+  &.matrix::before {
+    background-color: var(--eykt-color-on-surface);
+    mask: url("logo/matrix.svg") center / contain no-repeat;
+  }
+
+  &.qq::before {
+    background-color: var(--eykt-color-on-surface);
+    mask: url("logo/qq.svg") center / contain no-repeat;
+  }
 }
 
 .icon-shift {
