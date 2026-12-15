@@ -7,3 +7,6 @@ dist/
 # Auto-generated Configurations
 vite/font-config.ts
 src/styles/icon-font.css
+
+# Manually Maintained Typed File
+!src/solid.d.ts

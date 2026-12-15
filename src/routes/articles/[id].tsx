@@ -8,6 +8,7 @@ import { t } from "#i18n";
 import TitleBar from "../../controls/title-bar";
 import { paths } from "../../router";
 import { getRequestEvent, isServer } from "@solidjs/web";
+import MarkdownView from "../../article/markdown";
 
 export const route = defineFileRoute("/articles/:id", {
 	preload: ({ params }) => void getArticle(params.id),
@@ -24,7 +25,9 @@ export default function Article(props: RouteProps<typeof route>) {
 			<div class="page wide focus">
 				<TitleBar title={title()} backPath={paths.articles} />
 				<Show when={article()} fallback={<div>{t("empty.here")}</div>}>
-					<article style={{ "margin-block": "2.25rem" }}>{article()!.content}</article>
+					<article style={{ "margin-block": "2.25rem" }}>
+						<MarkdownView source={article()!.content} />
+					</article>
 				</Show>
 			</div>
 		</>

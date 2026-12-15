@@ -175,5 +175,15 @@ button {
 }
 
 article {
-  white-space: pre-wrap;
+  * {
+    user-select: text;
+  }
+
+  p {
+    margin-block: var(--eykt-space-2);
+  }
+
+  h2 {
+    margin-block: var(--eykt-space-3);
+  }
 }
