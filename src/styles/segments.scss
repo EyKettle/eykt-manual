@@ -28,3 +28,9 @@ code.at.id {
   text-align: center;
   white-space: pre-wrap;
 }
+
+.click-clip {
+  font-family: monospace;
+  user-select: all;
+  cursor: text;
+}
