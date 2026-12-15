@@ -1,4 +1,4 @@
-import { Card } from "eykt-ui";
+import { Box, Card, Icon } from "eykt-ui";
 import { t } from "#i18n";
 import { Title } from "@solidjs/meta";
 import TitleBar from "../controls/title-bar";
@@ -7,9 +7,9 @@ export default function () {
 	return (
 		<>
 			<Title>EyKt - {t("about.title")}</Title>
-			<div class="page wide container focus">
+			<div class="page wide container focus" style={{ "user-select": "text" }}>
 				<TitleBar title={t("about.title")} />
-				<div
+				<section
 					style={{
 						display: "grid",
 						"grid-template-columns": "auto auto",
@@ -51,7 +51,48 @@ export default function () {
 						<h3>SolidJS</h3>
 						<div>{t("tech.solid")}</div>
 					</Card>
-				</div>
+				</section>
+				<h2 style={{ "place-self": "center", "margin-block": "var(--eykt-space-2)" }}>
+					{t("contacts")}
+				</h2>
+				<section
+					style={{
+						display: "grid",
+						"grid-template-columns": "auto auto",
+						gap: "var(--eykt-space-2)",
+					}}
+				>
+					<Card
+						style={{ "grid-column": "span 2", position: "relative" }}
+						onCall={() => open("https://nerchat-doc.neboer.site", "_blank")}
+					>
+						<span class="click-clip icon-before matrix" data-isolated>
+							@eykettle:chat.neboer.site
+						</span>
+						<Icon
+							id="chevron_right"
+							style={{
+								position: "absolute",
+								right: "var(--eykt-space-3)",
+							}}
+						/>
+					</Card>
+					<Box>
+						<span class="click-clip icon-before matrix">@eykettle:mozilla.org</span>
+					</Box>
+					<Box>
+						<span class="click-clip icon-before qq">486716915</span>
+					</Box>
+					<Box style={{ "grid-column": "span 2" }}>
+						<Icon
+							id="mail"
+							style={{
+								translate: "-0.225rem 0",
+							}}
+						/>
+						<span class="click-clip">eydroflourictle@gmail.com</span>
+					</Box>
+				</section>
 			</div>
 		</>
 	);

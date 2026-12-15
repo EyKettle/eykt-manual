@@ -10,6 +10,7 @@ export default {
 	about: "关于",
 	"about.title": "关于这个站点",
 	"about.self": "一个用来烧水的电子设备",
+	contacts: "联系方式",
 	articles: "文章",
 	"articles.title": "文章列表",
 	"articles.desc": "看看我写了什么",

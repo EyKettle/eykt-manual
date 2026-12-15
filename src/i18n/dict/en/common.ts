@@ -8,6 +8,7 @@ export default {
 	about: "About",
 	"about.title": "About this site",
 	"about.self": "An electronic that boils water",
+	contacts: "Contact Information",
 	articles: "Articles",
 	"articles.title": "Article List",
 	"articles.desc": "Look what I wrote",
