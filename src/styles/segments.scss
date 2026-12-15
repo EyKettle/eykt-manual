@@ -6,16 +6,21 @@ code.at.id {
   background-color: var(--eykt-color-secondary-container);
 }
 
-.icon-before.github::before {
-  content: '';
-  background-color: var(--eykt-color-on-surface);
-  mask: url("logo/github.svg") center / contain no-repeat;
-  display: inline-block;
-  margin-right: var(--eykt-space-2);
-  width: 0.875em;
-  aspect-ratio: 1;
-  vertical-align: baseline;
-  translate: 0 0.075em;
+.icon-before {
+  &::before {
+    content: '';
+    display: inline-block;
+    margin-right: var(--eykt-space-2);
+    width: 0.875em;
+    aspect-ratio: 1;
+    vertical-align: baseline;
+    translate: 0 0.075em;
+  }
+
+  &.github::before {
+    background-color: var(--eykt-color-on-surface);
+    mask: url("logo/github.svg") center / contain no-repeat;
+  }
 }
 
 .icon-shift {
