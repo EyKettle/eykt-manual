@@ -17,8 +17,11 @@ export default {
 	"name.mine": "EyKettle",
 	"project.self": "The source code of this site",
 	"project.ui": "The UI library for EyKettle's sites",
+	"project.bitagent": "An AI agent that treats LLM purely as a text generator",
 	"tech.solid": "The web framework of this site",
 	works: "Works",
 	"works.title": "Portfolio",
 	"works.desc": "Try my ideas",
+	"works.empty": "There's nothing to experience yet :(",
+	"workOf.inProgress": "In Progress",
 } as const;

@@ -19,8 +19,11 @@ export default {
 	"name.mine": "电水壶",
 	"project.self": "这个站点的源码",
 	"project.ui": "电水壶为站点创建的 UI 库",
+	"project.bitagent": "纯粹将 LLM 视作文本生成器的 AI Agent",
 	"tech.solid": "站点的 Web 框架",
 	works: "作品",
 	"works.title": "作品集",
 	"works.desc": "试试我的想法",
+	"works.empty": "还没什么可体验的 :(",
+	"workOf.inProgress": "进行中",
 } as const satisfies DictionaryOf<"common">;
