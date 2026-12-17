@@ -23,7 +23,7 @@ export default {
 	"tech.solid": "站点的 Web 框架",
 	works: "作品",
 	"works.title": "作品集",
-	"works.desc": "试试我的想法",
+	"works.desc": "试试我的点子",
 	"works.empty": "还没什么可体验的 :(",
 	"workOf.inProgress": "进行中",
 } as const satisfies DictionaryOf<"common">;
