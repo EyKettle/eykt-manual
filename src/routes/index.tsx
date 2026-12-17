@@ -11,7 +11,7 @@ export default function () {
 			<Title>{t("home.title", { at: t("name.mine") })}</Title>
 			<div class="page wide container focus">
 				<h1>{rt("home.title", { at: <code class="at id">@{t("name.mine")}</code> })}</h1>
-				<div>{t("about.self")}</div>
+				<div style={{ "margin-block": "var(--eykt-space-2)" }}>{t("about.self")}</div>
 				<div class="home-cards">
 					<Card class="entrance" onCall={() => navigate(paths.articles)}>
 						<h3>
