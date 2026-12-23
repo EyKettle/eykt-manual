@@ -1,6 +1,6 @@
 @layer base, eykt-ui, app;
 
-@import "./styles/icon-font.css" layer(base);
+@import "material-symbols-baseline/outlined.css" layer(base);
 @import "eykt-ui/index.css" layer(eykt-ui);
 @import "./styles/segments.scss" layer(app);
 @import "./styles/controls.scss" layer(app);

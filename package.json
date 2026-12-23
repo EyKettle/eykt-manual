@@ -7,9 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "serve": "vite preview",
-    "lint": "tsc --noEmit & oxlint src",
-    "icon:shake": "tsx scripts/icon-tree-shaking.ts",
-    "prebuild": "pnpm icon:shake"
+    "lint": "tsc --noEmit & oxlint src"
   },
   "imports": {
     "#i18n": "./src/i18n/index.ts",
@@ -30,13 +28,13 @@
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
     "solid-js": "^2.0.5",
-    "unified": "^11.0.5",
-    "vite-font-extractor-plugin": "^3.1.0"
+    "unified": "^11.0.5"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "@types/node": "^26.6.12",
     "eslint-plugin-solid": "^0.20.1",
+    "material-symbols-baseline": "^0.1.1",
     "oxfmt": "^0.79.0",
     "oxlint": "^1.97.0",
     "sass": "^1.109.0",
