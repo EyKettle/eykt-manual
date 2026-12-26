@@ -3,4 +3,4 @@ allowBuilds:
   esbuild: true
   ttf2woff2: false
 minimumReleaseAgeExclude:
-  - material-symbols-baseline@0.1.1
+  - material-symbols-baseline@0.1.1 || 0.2.1
