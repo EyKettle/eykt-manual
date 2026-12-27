@@ -1,3 +1,4 @@
+import { cloudflare } from "@cloudflare/vite-plugin";
 import { defineConfig } from "vite";
 import solid from "@solidjs/vite-plugin";
 import fontReducer from "material-symbols-baseline";
@@ -14,6 +15,7 @@ export default defineConfig({
 			root: "./src",
 			scan: (s) => s.files("**/*.tsx", s.jsx("Icon").attr("id").variantFrom("variant")),
 		}),
+		cloudflare({ viteEnvironment: { name: "ssr" } }),
 		solid({ start: { middleware: "./src/Middleware.ts" }, ssr: true }),
 		fileRoutes({
 			types: "src/routes.d.ts",
