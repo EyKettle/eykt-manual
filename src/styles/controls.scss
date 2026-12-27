@@ -1,10 +1,17 @@
 button {
+
+  &.icon-left,
+  &.icon-right {
+    display: inline-flex;
+    gap: var(--eykt-space-1);
+  }
+
   &.icon-left {
-    padding-left: 0.75em;
+    padding-left: 0.875em;
   }
 
   &.icon-right {
-    padding-right: 0.75em;
+    padding-right: 0.875em;
   }
 }
 
