@@ -1,5 +1,5 @@
 import { Component, createMemo } from "solid-js";
-import { parseMarkdown, renderHast } from "./parser";
+import { parseMarkdown, renderHast } from "./markdown/parser";
 import { SolidComponents } from "../solid";
 
 interface Props {

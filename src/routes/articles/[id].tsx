@@ -8,7 +8,7 @@ import { t } from "#i18n";
 import TitleBar from "../../controls/title-bar";
 import { paths } from "../../router";
 import { getRequestEvent, isServer } from "@solidjs/web";
-import MarkdownView from "../../article/markdown";
+import MarkdownView from "../../controls/markdown";
 
 export const route = defineFileRoute("/articles/:id", {
 	preload: ({ params }) => void getArticle(params.id),
