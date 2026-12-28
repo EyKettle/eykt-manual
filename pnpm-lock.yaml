@@ -70,8 +70,8 @@ importers:
         specifier: ^0.20.1
         version: 0.20.1
       material-symbols-baseline:
-        specifier: ^0.2.1
-        version: 0.2.1(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(sass@1.109.0)(tsx@4.23.16))
+        specifier: ^0.2.2
+        version: 0.2.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(sass@1.109.0)(tsx@4.23.16))
       oxfmt:
         specifier: ^0.79.0
         version: 0.79.0
@@ -1729,8 +1729,8 @@ packages:
   markdown-table@3.1.0:
     resolution: {integrity: sha512-xpeSCdM+B+6P3ncfgaB7FoDbtJ30xAe6Z18TGT7AgXJsHqCElCICZovQqdRMm7kHgpTyYv36EupqewoFFSB8vw==}
 
-  material-symbols-baseline@0.2.1:
-    resolution: {integrity: sha512-l1nah5jT0dYF44bYpAb5Yz99wSGgh+5hHs9pf8330NIW8hU1i3VXbReh0rx7yxakelaM0UtIzO4kP2wuOf1Vmg==}
+  material-symbols-baseline@0.2.2:
+    resolution: {integrity: sha512-jPy8ohflowJhG0Eo1IALHmrwcnJk2F9i+j2v1bV+cTUeuyWS+SO2pQ5KVp4Q4Gydt6u1SDulLORdY71U7fSYcg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -3396,7 +3396,7 @@ snapshots:
 
   markdown-table@3.1.0: {}
 
-  material-symbols-baseline@0.2.1(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(sass@1.109.0)(tsx@4.23.16)):
+  material-symbols-baseline@0.2.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@babel/parser': 7.29.21
       picomatch: 4.0.7
