@@ -19,7 +19,7 @@ const TitleBar: Component<Props> = (props) => {
 				onCall={() => navigate(props.backPath ?? -1)}
 				class="secondary circle"
 				style={{
-					"font-size": "1.25rem",
+					"font-size": "1.375rem",
 					width: "3rem",
 					padding: "unset",
 					"margin-right": "var(--eykt-space-3)",
