@@ -23,7 +23,7 @@ export default function Article(props: RouteProps<typeof route>) {
 				{t("articles")} - {title()}
 			</Title>
 			<div class="page wide focus">
-				<TitleBar title={title()} backPath={paths.articles} />
+				<TitleBar title={title()} backPath={paths.articles} backLabel={t("back.articles")} />
 				<Show when={article()} fallback={<div>{t("empty.here")}</div>}>
 					<article style={{ "margin-block": "2.25rem" }}>
 						<MarkdownView source={article()!.content} />

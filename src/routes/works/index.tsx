@@ -9,7 +9,7 @@ export default function () {
 		<>
 			<Title>{"Eykt - " + t("works.title")}</Title>
 			<div class="page wide container focus">
-				<TitleBar title={t("works.title")} backPath={paths} />
+				<TitleBar title={t("works.title")} backPath={paths} backLabel={t("back.home")} />
 				<Icon id="box" style={{ "font-size": "7em", color: "var(--eykt-color-on-secondary)" }} />
 				<div style={{ "place-self": "center", "margin-bottom": "var(--eykt-space-6)" }}>
 					{t("works.empty")}

@@ -11,7 +11,7 @@ export default function () {
 		<>
 			<Title>Eykt - {t("notFound")}</Title>
 			<div class="page wide container focus">
-				<TitleBar title={t("notFound")} backPath={paths} />
+				<TitleBar title={t("notFound")} backPath={paths} backLabel={t("back.home")} />
 				<section class="container center">
 					<Icon
 						id="not_listed_location"

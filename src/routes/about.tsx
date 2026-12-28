@@ -9,7 +9,7 @@ export default function () {
 		<>
 			<Title>EyKt - {t("about.title")}</Title>
 			<div class="page wide container focus" style={{ "user-select": "text" }}>
-				<TitleBar title={t("about.title")} backPath={paths} />
+				<TitleBar title={t("about.title")} backPath={paths} backLabel={t("back.home")} />
 				<section
 					style={{
 						display: "grid",

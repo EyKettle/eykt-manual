@@ -9,7 +9,7 @@ export default function () {
 		<>
 			<Title>{"Eykt - " + t("articles.title")}</Title>
 			<div class="page wide container focus">
-				<TitleBar title={t("articles.title")} backPath={paths} />
+				<TitleBar title={t("articles.title")} backPath={paths} backLabel={t("back.home")} />
 				<ArticleList />
 			</div>
 		</>
