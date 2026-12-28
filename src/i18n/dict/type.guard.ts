@@ -1,8 +1,19 @@
-import { DictionaryOf, Namespace } from "../types";
+import { DictionaryOf, Namespace, PluralBaseKeys } from "../types";
 import { dictPageMap } from "../config";
 
 export type noDuplicateKeys = AssertNever<DictCollisions>;
 export type noDuplicateRoute = AssertNever<RouteCollisions>;
+export type zhCommonComplete = AssertNever<
+	PluralKeyGaps<typeof import("./zh-Hans/common").default>
+>;
+
+type PluralKeyGaps<D> = {
+	[B in PluralBaseKeys]: B extends keyof D
+		? never
+		: Extract<keyof D, `${B}.${Intl.LDMLPluralRule}`> extends never
+			? B
+			: never;
+}[PluralBaseKeys];
 
 type DictKeys<K extends Namespace> = keyof DictionaryOf<K> & string;
 type DictCollisions = {

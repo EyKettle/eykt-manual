@@ -1,4 +1,4 @@
-import type { DictionaryOf } from "../../types";
+import type { LocalizedDictionaryOf } from "../../types";
 
 export default {
 	"empty.here": "这里没什么东西",
@@ -26,4 +26,4 @@ export default {
 	"works.desc": "试试我的点子",
 	"works.empty": "还没什么可体验的 :(",
 	"workOf.inProgress": "进行中",
-} as const satisfies DictionaryOf<"common">;
+} as const satisfies LocalizedDictionaryOf<"common">;

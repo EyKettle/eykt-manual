@@ -1,6 +1,6 @@
 // oxlint-disable solid/reactivity
 import { Accessor, createEffect, createMemo, createRoot, createSignal } from "solid-js";
-import { DictCache, Dictionary, Locale, Namespace } from "./types";
+import { AllKeys, DictCache, Dictionary, Locale, Namespace, PluralBaseKeys } from "./types";
 import {
 	resolveRichTemplate,
 	resolveTemplate,
@@ -30,7 +30,7 @@ const dictPage = isServer
 	: createMemo<Namespace>(() => dictPageForPath(pathname()));
 const dict = isServer
 	? () => dictForLocale(locale(), dictCache)
-	: createMemo<Dictionary>(
+	: createMemo<Partial<Dictionary>>(
 			() => {
 				const l = locale();
 				const page = dictPage();
@@ -44,7 +44,14 @@ const dict = isServer
 			{ lazy: true },
 		);
 
-export const { t, rt } = createTranslator(locale, dict);
+export const { t, rt } = createTranslator(locale, dict as Accessor<Dictionary>);
+export function pt(key: PluralBaseKeys, n: number) {
+	const category = new Intl.PluralRules(locale()).select(n);
+	for (const candidate of [`${key}.${category}`, `${key}.other`, key]) {
+		if (candidate in dict()) return t(candidate as AllKeys, { n });
+	}
+	return key;
+}
 
 function pathname(): string {
 	if (isServer) return new URL(getRequestEvent()!.request.url).pathname;
