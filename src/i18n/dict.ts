@@ -5,7 +5,7 @@ export async function cacheDictPages<const Ns extends readonly Namespace[]>(
 	locale: Locale,
 	names: Ns,
 	cache: DictCache,
-): Promise<Dictionary> {
+): Promise<Partial<Dictionary>> {
 	return Promise.all(names.map((ns) => loadDictPage(locale, ns))).then((loaded) => {
 		names.forEach((ns, i) => cache.set(`${locale}:${ns}`, loaded[i]!));
 		return dictForLocale(locale, cache);
@@ -24,10 +24,10 @@ export async function loadDictPage<K extends Namespace>(
 	return loaded.default as Dictionary;
 }
 
-export function dictForLocale(locale: Locale, cache: DictCache): Dictionary {
+export function dictForLocale(locale: Locale, cache: DictCache): Partial<Dictionary> {
 	const flat: Record<string, unknown> = {};
 	for (const ns of namespaces) Object.assign(flat, cache.get(`${locale}:${ns}`));
-	return flat as Dictionary;
+	return flat as Partial<Dictionary>;
 }
 
 export function dictPageForPath(pathname: string): Namespace {
