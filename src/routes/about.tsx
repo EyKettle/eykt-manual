@@ -83,13 +83,10 @@ export default function () {
 					<Box>
 						<span class="click-clip icon-before qq">486716915</span>
 					</Box>
-					<Box style={{ "grid-column": "span 2" }}>
-						<Icon
-							id="mail"
-							style={{
-								translate: "-0.225rem 0",
-							}}
-						/>
+					<Box
+						style={{ "grid-column": "span 2", display: "inline-flex", gap: "var(--eykt-space-1)" }}
+					>
+						<Icon id="mail" />
 						<span class="click-clip">eydroflourictle@gmail.com</span>
 					</Box>
 				</section>
