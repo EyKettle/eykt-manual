@@ -19,7 +19,7 @@ function bootLocale(): Locale {
 const [clientLocale, setLocale] = createSignal<Locale>(bootLocale());
 
 export function locale(): Locale {
-	if (isServer) return getRequestEvent()?.locals.locale ?? defaultLocale;
+	if (isServer) return getRequestEvent()?.locals.i18n.locale ?? defaultLocale;
 	return clientLocale();
 }
 export { setLocale };
