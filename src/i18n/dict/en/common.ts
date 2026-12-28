@@ -3,6 +3,8 @@ export default {
 	notFound: "Not Found",
 	"notFound.page": "Did not find this page.\nYou might go to the wrong address.",
 	back: "Back",
+	"back.home": "Back to home page",
+	"back.articles": "Back to the article list",
 	home: "Home",
 	"home.title": "The Manual of {{at}}",
 	about: "About",

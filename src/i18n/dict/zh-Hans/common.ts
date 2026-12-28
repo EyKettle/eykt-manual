@@ -5,6 +5,8 @@ export default {
 	notFound: "未找到",
 	"notFound.page": "没找到这是什么页面。\n你可能访问错了地址。",
 	back: "返回",
+	"back.home": "回到首页",
+	"back.articles": "回到文章列表",
 	home: "主页",
 	"home.title": "{{at}} 的说明书",
 	about: "关于",
