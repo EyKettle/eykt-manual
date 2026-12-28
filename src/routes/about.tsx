@@ -2,13 +2,14 @@ import { Box, Card, Icon } from "eykt-ui";
 import { t } from "#i18n";
 import { Title } from "@solidjs/meta";
 import TitleBar from "../controls/title-bar";
+import { paths } from "../router";
 
 export default function () {
 	return (
 		<>
 			<Title>EyKt - {t("about.title")}</Title>
 			<div class="page wide container focus" style={{ "user-select": "text" }}>
-				<TitleBar title={t("about.title")} />
+				<TitleBar title={t("about.title")} backPath={paths} />
 				<section
 					style={{
 						display: "grid",
