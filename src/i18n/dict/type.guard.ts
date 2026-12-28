@@ -1,8 +1,8 @@
 import { DictionaryOf, Namespace } from "../types";
 import { dictPageMap } from "../config";
 
-type _noDuplicateKeys = AssertNever<DictCollisions>;
-type _noDuplicateRoute = AssertNever<RouteCollisions>;
+export type noDuplicateKeys = AssertNever<DictCollisions>;
+export type noDuplicateRoute = AssertNever<RouteCollisions>;
 
 type DictKeys<K extends Namespace> = keyof DictionaryOf<K> & string;
 type DictCollisions = {
