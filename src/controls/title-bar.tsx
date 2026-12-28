@@ -1,3 +1,4 @@
+import { t } from "#i18n";
 import { PathEnd, useNavigate } from "@solidjs/router";
 import { Button, Icon } from "eykt-ui";
 import { Component } from "solid-js";
@@ -5,6 +6,7 @@ import { Component } from "solid-js";
 interface Props {
 	title: string;
 	backPath?: PathEnd;
+	backLabel?: string;
 }
 const TitleBar: Component<Props> = (props) => {
 	const navigate = useNavigate();
@@ -24,6 +26,7 @@ const TitleBar: Component<Props> = (props) => {
 					padding: "unset",
 					"margin-right": "var(--eykt-space-3)",
 				}}
+				aria-label={props.backLabel ?? t("back")}
 			>
 				<Icon id="arrow_back" />
 			</Button>
