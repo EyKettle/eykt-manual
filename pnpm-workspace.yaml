@@ -4,4 +4,4 @@ allowBuilds:
   ttf2woff2: false
   workerd: true
 minimumReleaseAgeExclude:
-  - material-symbols-baseline@0.1.1 || 0.2.1
+  - material-symbols-baseline
