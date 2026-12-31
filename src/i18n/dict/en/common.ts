@@ -15,6 +15,7 @@ export default {
 	"articles.title": "Article List",
 	"articles.desc": "Look what I wrote",
 	moments: "Moments",
+	"moments.title": "Moments",
 	"moments.desc": "See what I'm thinking",
 	"name.mine": "EyKettle",
 	"project.self": "The source code of this site",

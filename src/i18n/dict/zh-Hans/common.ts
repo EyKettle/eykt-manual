@@ -17,6 +17,7 @@ export default {
 	"articles.title": "文章列表",
 	"articles.desc": "看看我写了什么",
 	moments: "动态",
+	"moments.title": "动态",
 	"moments.desc": "了解我在想什么",
 	"name.mine": "电水壶",
 	"project.self": "这个站点的源码",
