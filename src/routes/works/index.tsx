@@ -2,7 +2,7 @@ import { Title } from "@solidjs/meta";
 import { t } from "#i18n";
 import TitleBar from "../../controls/title-bar";
 import { paths } from "../../router";
-import { Card, Icon } from "eykt-ui";
+import { Box, Card, Icon } from "eykt-ui";
 
 export default function () {
 	return (
@@ -21,7 +21,17 @@ export default function () {
 					onCall={() => open("https://github.com/EyKettle/bitagent/tree/exploration", "_blank")}
 					class="entrance"
 				>
-					<h3 class="icon-before github">BitAgent</h3>
+					<h3 class="icon-before github">
+						BitAgent
+						<Box
+							class="badge"
+							style={{ "margin-left": "var(--eykt-space-2)" }}
+							aria-label={t("work.state.pause")}
+							title={t("work.state.pause")}
+						>
+							<Icon id="pause" />
+						</Box>
+					</h3>
 					<div>{t("project.bitagent")}</div>
 				</Card>
 			</div>
