@@ -15,6 +15,19 @@ button {
   }
 }
 
+.badge {
+  display: inline-flex;
+  padding: var(--eykt-padding-small);
+  font-size: 0.875rem;
+  border-radius: 50cqmax;
+  color: var(--eykt-color-on-secondary-container);
+  background-color: var(--eykt-color-secondary-container);
+  vertical-align: middle;
+
+  font-weight: normal;
+  font-variation-settings: "FILL" 1;
+}
+
 .page.focus {
   padding-top: 6rem;
   padding-bottom: 8rem;
