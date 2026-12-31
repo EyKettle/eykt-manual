@@ -15,7 +15,6 @@ export default function () {
 				<section class="container center">
 					<Icon
 						id="not_listed_location"
-						class="icon-shift"
 						style={{
 							"font-size": "7em",
 						}}
