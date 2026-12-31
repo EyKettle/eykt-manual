@@ -16,7 +16,7 @@ export default defineConfig({
 			scan: (s) => s.files("**/*.tsx", s.jsx("Icon").attr("id").variantFrom("variant")),
 		}),
 		cloudflare({ viteEnvironment: { name: "ssr" } }),
-		solid({ start: { middleware: "./src/Middleware.ts" }, ssr: true }),
+		solid({ start: { middleware: "./src/Middleware.ts" }, ssr: true, serverFunctions: true }),
 		fileRoutes({
 			types: "src/routes.d.ts",
 		}),
