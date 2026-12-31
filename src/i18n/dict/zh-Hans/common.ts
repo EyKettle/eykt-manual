@@ -28,4 +28,5 @@ export default {
 	"works.desc": "试试我的点子",
 	"works.empty": "还没什么可体验的 :(",
 	"workOf.inProgress": "进行中",
+	"work.state.pause": "暂停开发",
 } as const satisfies LocalizedDictionaryOf<"common">;

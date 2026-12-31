@@ -26,4 +26,5 @@ export default {
 	"works.desc": "Try my ideas",
 	"works.empty": "There's nothing to experience yet :(",
 	"workOf.inProgress": "In Progress",
+	"work.state.pause": "Development suspended",
 } as const;
