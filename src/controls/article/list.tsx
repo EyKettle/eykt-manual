@@ -1,11 +1,11 @@
 import { Component, For } from "solid-js";
 import ArticleCard from "./card";
-import { fakeArticleMetadatas } from "../../article/metadata";
+import { ArticleSummary } from "../../data/articles";
 
-const ArticleList: Component = () => {
+const ArticleList: Component<ArticleSummary[]> = (articles) => {
 	return (
 		<div class="page wide container card-list">
-			<For each={fakeArticleMetadatas}>{(article) => <ArticleCard {...article} />}</For>
+			<For each={articles}>{(article) => <ArticleCard {...article} />}</For>
 		</div>
 	);
 };
