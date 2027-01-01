@@ -1,4 +1,4 @@
-export type Attachment = {
+export type Media = {
 	url: string;
 	mimeType: string;
 	size: number;
