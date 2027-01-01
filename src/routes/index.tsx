@@ -27,7 +27,7 @@ export default function () {
 						</h3>
 						<div>{t("works.desc")}</div>
 					</Card>
-					<Card class="entrance">
+					<Card class="entrance" onCall={() => navigate(paths.moments)}>
 						<h3>
 							<Icon id="cognition" class="gap after" />
 							{t("moments")}
