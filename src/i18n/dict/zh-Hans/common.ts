@@ -4,6 +4,7 @@ export default {
 	"empty.here": "这里没什么东西",
 	notFound: "未找到",
 	"notFound.page": "没找到这是什么页面。\n你可能访问错了地址。",
+	"notFound.article": "这篇文章不存在。\n也许未来会有？",
 	back: "返回",
 	"back.home": "回到首页",
 	"back.articles": "回到文章列表",

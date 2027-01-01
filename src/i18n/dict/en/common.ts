@@ -2,6 +2,7 @@ export default {
 	"empty.here": "There's nothing here",
 	notFound: "Not Found",
 	"notFound.page": "Did not find this page.\nYou might go to the wrong address.",
+	"notFound.article": "This article doesn't exist.\nOr maybe someday it will?",
 	back: "Back",
 	"back.home": "Back to home page",
 	"back.articles": "Back to the article list",
