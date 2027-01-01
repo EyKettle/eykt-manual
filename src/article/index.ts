@@ -1,1 +1,1 @@
-export type { ArticleMetadata } from "./metadata.ts";
+export type { Article } from "./metadata.ts";

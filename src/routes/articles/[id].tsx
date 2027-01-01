@@ -1,4 +1,4 @@
-import { ArticleMetadata } from "#article";
+import { Article } from "#article";
 import { Title } from "@solidjs/meta";
 import { query, RouteProps } from "@solidjs/router";
 import { defineFileRoute } from "@solidjs/router/fs";
@@ -14,7 +14,7 @@ export const route = defineFileRoute("/articles/:id", {
 	preload: ({ params }) => void getArticle(params.id),
 });
 
-export default function Article(props: RouteProps<typeof route>) {
+export default function ArticlePage(props: RouteProps<typeof route>) {
 	const article = createMemo(() => getArticle(props.params.id));
 	const title = createMemo(() => (article() ? article()!.metadata.title : t("notFound")));
 	return (
@@ -33,11 +33,6 @@ export default function Article(props: RouteProps<typeof route>) {
 		</>
 	);
 }
-
-type Article = {
-	metadata: ArticleMetadata;
-	content: string;
-};
 
 export const getArticle = query(async (id: string) => {
 	const metadata = fakeArticleMetadatas.find((a) => a.id === id);

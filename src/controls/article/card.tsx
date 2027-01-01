@@ -1,11 +1,11 @@
 import { Card } from "eykt-ui";
 import { Component, For } from "solid-js";
 import Tag from "../tag";
-import { ArticleMetadata } from "#article";
 import { useNavigate } from "@solidjs/router";
 import { paths } from "../../router";
+import { ArticleSummary } from "../../data/articles";
 
-const ArticleCard: Component<ArticleMetadata> = (props) => {
+const ArticleCard: Component<ArticleSummary> = (props) => {
 	const navigate = useNavigate();
 	return (
 		<Card class="card article container" onCall={() => navigate(paths.articles(props.id))}>
