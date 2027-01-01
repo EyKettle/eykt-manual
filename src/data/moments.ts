@@ -18,7 +18,7 @@ export async function getMomentPage(cursor?: Cursor): Promise<Page<Moment, Curso
 		id: row.id,
 	}));
 	const attachments = await fetchAttachments(pageRows.map((row) => row.id));
-	return { items: attachById(pageRows, attachments, "attachments"), nextCursor };
+	return { items: attachById(pageRows, { attachments }), nextCursor };
 }
 
 async function fetchMomentRows(limit: number, cursor?: Cursor): Promise<MomentRow[]> {

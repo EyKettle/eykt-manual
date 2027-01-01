@@ -13,13 +13,20 @@ export function splitProbe<T, C>(
 	return { pageRows, nextCursor };
 }
 
-export function attachById<T extends { id: number }, K extends string, V>(
+export function attachById<
+	T extends { id: number },
+	M extends Record<string, Map<number, unknown>>,
+>(
 	rows: T[],
-	valueMap: Map<number, V>,
-	field: K,
-	fallback?: V,
-): (T & Record<K, V>)[] {
-	return rows.map(
-		(row) => ({ ...row, [field]: valueMap.get(row.id) ?? fallback }) as T & Record<K, V>,
-	);
+	valueMaps: M,
+): (T & { [K in keyof M]: M[K] extends Map<number, infer V> ? V | undefined : never })[] {
+	return rows.map((row) => {
+		const attached: Record<string, unknown> = { ...row };
+		for (const [field, valueMap] of Object.entries(valueMaps)) {
+			attached[field] = valueMap.get(row.id);
+		}
+		return attached as T & {
+			[K in keyof M]: M[K] extends Map<number, infer V> ? V | undefined : never;
+		};
+	});
 }
