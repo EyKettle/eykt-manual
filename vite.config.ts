@@ -13,7 +13,14 @@ export default defineConfig({
 		checkDictionaries(),
 		fontReducer({
 			root: "./src",
-			scan: (s) => s.files("**/*.tsx", s.jsx("Icon").attr("id").variantFrom("variant")),
+			scan: (s) => {
+				s.ignoreFiles("controls/empty-list.tsx");
+				return s.files(
+					"**/*.tsx",
+					s.jsx("Icon").attr("id").variantFrom("variant"),
+					s.jsx("EmptyList").attr("icon").variant("outlined"),
+				);
+			},
 		}),
 		cloudflare({ viteEnvironment: { name: "ssr" } }),
 		solid({ start: { middleware: "./src/Middleware.ts" }, ssr: true, serverFunctions: true }),
